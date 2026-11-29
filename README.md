@@ -10,24 +10,36 @@ Design original, efficient, and creative algorithmic solutions to real-world pro
 Build awareness about opportunities in the use of algorithms and IT technologies for social and sustainable development
 
 # Lecture Plan
- 
+* Problem Formulation  [MB Ch1, 2; NV Ch1]
+* Bounding problem complexity [MB Ch 3,4]
+* Algorithms from Bharatvarsha: Kuttaka, Chakravala []
+* Combinatorics and Binary Roots: Iterative algorithms and Infinite series []
+* Placement Algorithms []
+* Network Flows       [MB Ch 21-24]
+* Bipartite Matching [MB Ch 21-24]
 
-
-# Labs
-
-
-
-
+* Scheduling and Routing Problems 
+* Nature-Inspired Algorithms
+* Particle Swarm Optimization, Social Intelligence
+* Resource Allocation
+* Markov Decision Processes
+* Convex Optimization     [NV Ch3]
+* Online Learning with Multiplicative Weights Update [NV Ch7]
 
 
 # Resources
 
-Optimization: Principles and Algorithms, Michel Bierlaire, EPFL Press, distributed by CRC press. (https://transp-or.epfl.ch/optimization/book.html)
-
+[MB] Optimization: Principles and Algorithms, Michel Bierlaire, EPFL Press, distributed by CRC press. (https://transp-or.epfl.ch/optimization/book.html)
 https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorithms2018.pdf
 
-Convex Optimization Book: https://convex-optimization.github.io/
+[NV] Convex Optimization Book by Nisheeth Vishnoi: https://convex-optimization.github.io/
 
+# Software
+https://apmonitor.com/wiki/index.php/Main/PythonApp
+https://flow.byu.edu/me575/ 
+https://www.edx.org/learn/math/rwth-aachen-university-mathematical-optimization-for-engineers
+https://apmonitor.com/me575/index.php/Main/BookChapters
+https://mobook.github.io/MO-book/intro.html#
 
 
 
