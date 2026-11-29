@@ -34,17 +34,25 @@ We analyze them in detail and in a gradual manner, starting with the simplest on
 * __Combinatorics and Binary Roots: Iterative algorithms and Infinite series []__
 
   
-* Linear Programming [MB Ch16, SO Ch2]
+* __Linear Programming [MB Ch16, SO Ch2]__
+We now address the description of algorithms for solving constrained optimization problems. Chapter 16 describes one of the most famous algorithms, the simplex
+method for linear optimization. A version of Newton’s method for constrained problems, based on projection operators of these constraints, is described in Chapter 17.
+Dikin’s method in Section 17.3 for linear optimization problems constitutes a transition towards a presentation of interior point methods (Chapter 18). 
 
+* __Two-Stage Stochastic Linear Programs with Fixed Recourse [SO Ch3]__
 
-* Two-Stage Stochastic Linear Programs with Fixed Recourse [SO Ch3]
-* Network Flows       [MB Ch 21-24]
-* Bipartite Matching [MB Ch 21-24]
-* Scheduling and Routing Problems 
+  
+* __Network Flows       [MB Ch 21-24]__
+Our daily life is full of networks. We drive on a network of roads and highways. We receive water and electricity at home through the corresponding supply networks.
+Our houses are connected to a network of sewers for the evacuation of waste water. Our computers communicate over the internet, and our wireless phones are connected
+through a network of antennas. We exchange messages and pictures with our friends on social networks. We participate in professional meetings for the sake of “networking.”
+Our brain is generating ideas and emotions from a network of neurons. In this book, we define a network as a mathematical object, with interesting properties that
+are exploited to solve optimization problems. The analogy with “real” networks allows us to develop intuitions about these properties. But the mathematical abstraction is
+also useful for applications that have nothing to do with networks in real life.
 
 * Nature-Inspired Algorithms
 * Particle Swarm Optimization, Social Intelligence
-* Resource Allocation
+
 * Convex Optimization     [NV Ch3]
 * Online Learning with Multiplicative Weights Update [NV Ch7]
 * Markov Decision Processes
@@ -63,6 +71,8 @@ https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorith
 [SO] Introduction to Stochastic Programming, JR Birge, Francois Louveaux, Springer
 
 # Software
+* __PRIMARY__ https://pyomo.readthedocs.io/en/stable/
+* https://mobook.github.io/MO-book/intro.html
 * https://apmonitor.com/wiki/index.php/Main/PythonApp
 * https://flow.byu.edu/me575/ 
 * https://www.edx.org/learn/math/rwth-aachen-university-mathematical-optimization-for-engineers
