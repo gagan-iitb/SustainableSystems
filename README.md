@@ -57,6 +57,22 @@ also useful for applications that have nothing to do with networks in real life.
 * Online Learning with Multiplicative Weights Update [NV Ch7]
 * Markov Decision Processes
 
+__APPLICATIONS__
+Building Insulation: https://ampl.com/mo-book/notebooks/06/building-insulation.html
+Energy Optimization: https://ampl.com/mo-book/notebooks/09/economicdispatch.html
+Shift Scheduling: https://ampl.com/mo-book/notebooks/03/shift-scheduling.html
+Maintenance Planning: https://ampl.com/mo-book/notebooks/03/maintenance-planning.html
+Energy Disptach problem: https://ampl.com/mo-book/notebooks/04/power-network.html
+Farmer's Problem: https://ampl.com/mo-book/notebooks/10/farmer.html
+Real World Shortest path: https://mobook.github.io/MO-book/notebooks/04/09-shortest-path-road-networks.html
+https://github.com/Pyomo/pyomo-gallery/wiki
+
+
+
+
+
+
+
 # Resources
 
 [MB] Optimization: Principles and Algorithms, Michel Bierlaire, EPFL Press, distributed by CRC press. (https://transp-or.epfl.ch/optimization/book.html)
@@ -72,12 +88,27 @@ https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorith
 
 # Software
 * __PRIMARY__ https://pyomo.readthedocs.io/en/stable/
+* https://ampl.com/mo-book/index.html
+* https://pypi.org/project/PuLP/
 * https://mobook.github.io/MO-book/intro.html
 * https://apmonitor.com/wiki/index.php/Main/PythonApp
 * https://flow.byu.edu/me575/ 
 * https://www.edx.org/learn/math/rwth-aachen-university-mathematical-optimization-for-engineers
 * https://apmonitor.com/me575/index.php/Main/BookChapters
 * https://mobook.github.io/MO-book/intro.html#
+
+
+# Video Tutorials
+
+Pyomo : https://www.youtube.com/@DrKatieRIT/playlists
+https://www.youtube.com/playlist?list=PLaoe2MTbJBvpFPyMMSOB-WrHofdHo3e74
+
+# Research papers
+An analytical approach to optimizing sustainable farm operations through linear reformulation
+https://www.sciencedirect.com/science/article/pii/S2772662225000888
+
+
+
 
 
 
