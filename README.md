@@ -11,10 +11,32 @@ Build awareness about opportunities in the use of algorithms and IT technologies
 
 # Lecture Plan
 * Problem Formulation  [MB Ch1, 2; NV Ch1, SO Ch1]
+
+Modeling is a necessity before any optimization process. How do we translate a specific problem statement into a mathematical formulation that allows its analysis and its resolution? In this first part, we propose modeling in the field of optimization. Then, we identify the properties of the optimization problem that are useful in the development of the theory and algorithms.
+We identify the properties of the objective function which are useful in the development of theory and algorithms. A crucial part in optimization is to understand the geometry of the problem. Derivatives play a central
+role in this analysis. We also identify what constitutes a good or a bad geometry for a problem.
+  
 * Bounding problem complexity [MB Ch 3,4]
+Life would be easier without constraints. Or would it? In this chapter, we investigate ways to remove some of them, or even all of them. And when some remain, they need to be properly understood in order to be verified. As algorithms need to move along directions that are compatible with the constraints, such directions are characterized in various contexts. We put a special emphasis on linear constraints, which the analysis simplifies significantly.
+There are those who are subject to constraints and others who impose them. We now take the point of view of the second category in order to analyze an optimization problem from a different angle.
+
+* Optimality Conditions [MB Ch 5,6]
+  Before developing algorithms that enable us to identify solutions to an optimization problem, we must be able to decide whether a given point is optimal or not. These optimality conditions have three key roles in the development of algorithms:
+1. they provide a theoretical analysis of the problem,
+2. they directly inspire ideas for algorithms,
+3. they render it possible to determine a stopping criterion for iterative algorithms.
+We analyze them in detail and in a gradual manner, starting with the simplest ones.
+
 * Algorithms from Bharatvarsha: Kuttaka, Chakravala []
+
+
+  
 * Combinatorics and Binary Roots: Iterative algorithms and Infinite series []
+
+  
 * Linear Programming [MB Ch16, SO Ch2]
+
+
 * Two-Stage Stochastic Linear Programs with Fixed Recourse [SO Ch3]
 * Network Flows       [MB Ch 21-24]
 * Bipartite Matching [MB Ch 21-24]
