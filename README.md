@@ -10,22 +10,22 @@ Design original, efficient, and creative algorithmic solutions to real-world pro
 Build awareness about opportunities in the use of algorithms and IT technologies for social and sustainable development
 
 # Lecture Plan
-* Problem Formulation  [MB Ch1, 2; NV Ch1]
+* Problem Formulation  [MB Ch1, 2; NV Ch1, SO Ch1]
 * Bounding problem complexity [MB Ch 3,4]
 * Algorithms from Bharatvarsha: Kuttaka, Chakravala []
 * Combinatorics and Binary Roots: Iterative algorithms and Infinite series []
-* Placement Algorithms []
+* Linear Programming [MB Ch16, SO Ch2]
+* Two-Stage Stochastic Linear Programs with Fixed Recourse [SO Ch3]
 * Network Flows       [MB Ch 21-24]
 * Bipartite Matching [MB Ch 21-24]
-
 * Scheduling and Routing Problems 
+
 * Nature-Inspired Algorithms
 * Particle Swarm Optimization, Social Intelligence
 * Resource Allocation
-* Markov Decision Processes
 * Convex Optimization     [NV Ch3]
 * Online Learning with Multiplicative Weights Update [NV Ch7]
-
+* Markov Decision Processes
 
 # Resources
 
@@ -34,12 +34,18 @@ https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorith
 
 [NV] Convex Optimization Book by Nisheeth Vishnoi: https://convex-optimization.github.io/
 
+[GYB] GanitaYuktiBhasa of Jyesthadeva by K V Sarma, Hindustan Book Agency
+
+[DAA] Design and analysis of algorithms, a contemporary perspective, Sandeep Sen and Amit Kumar, Cambridge Press, 2019.
+
+[SO] Introduction to Stochastic Programming, JR Birge, Francois Louveaux, Springer
+
 # Software
-https://apmonitor.com/wiki/index.php/Main/PythonApp
-https://flow.byu.edu/me575/ 
-https://www.edx.org/learn/math/rwth-aachen-university-mathematical-optimization-for-engineers
-https://apmonitor.com/me575/index.php/Main/BookChapters
-https://mobook.github.io/MO-book/intro.html#
+* https://apmonitor.com/wiki/index.php/Main/PythonApp
+* https://flow.byu.edu/me575/ 
+* https://www.edx.org/learn/math/rwth-aachen-university-mathematical-optimization-for-engineers
+* https://apmonitor.com/me575/index.php/Main/BookChapters
+* https://mobook.github.io/MO-book/intro.html#
 
 
 
