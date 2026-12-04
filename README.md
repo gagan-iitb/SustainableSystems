@@ -6,8 +6,8 @@ This course teaches students how to transform complex real-world challenges into
 # Learning Outcomes
 
 On successful completion of the course, a student will be able to:
-Design original, efficient, and creative algorithmic solutions to real-world problems with constraints. 
-Build awareness about opportunities in the use of algorithms and IT technologies for social and sustainable development
+* Design original, efficient, and creative algorithmic solutions to real-world problems with constraints. 
+* Build awareness about opportunities in the use of algorithms and IT technologies for social and sustainable development
 
 # Lecture Plan
 * __Problem Formulation  [MB Ch1, 2; NV Ch1, SO Ch1]__
@@ -68,6 +68,7 @@ __APPLICATIONS__
 * https://github.com/Pyomo/pyomo-gallery/wiki
 
 # Resources
+[HO] Hands-On Mathematical Optimization with Python, Krzysztof Postek, Alessandro Zocca, Joaquim A. S. Gromicho , Jeffrey C. Kantor, Cambridge University press.
 
 [MB] Optimization: Principles and Algorithms, Michel Bierlaire, EPFL Press, distributed by CRC press. (https://transp-or.epfl.ch/optimization/book.html)
 https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorithms2018.pdf
@@ -79,6 +80,8 @@ https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorith
 [DAA] Design and analysis of algorithms, a contemporary perspective, Sandeep Sen and Amit Kumar, Cambridge Press, 2019.
 
 [SO] Introduction to Stochastic Programming, JR Birge, Francois Louveaux, Springer
+
+
 
 # Software
 * __PRIMARY__ https://pyomo.readthedocs.io/en/stable/
