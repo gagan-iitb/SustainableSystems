@@ -58,20 +58,14 @@ also useful for applications that have nothing to do with networks in real life.
 * Markov Decision Processes
 
 __APPLICATIONS__
-Building Insulation: https://ampl.com/mo-book/notebooks/06/building-insulation.html
-Energy Optimization: https://ampl.com/mo-book/notebooks/09/economicdispatch.html
-Shift Scheduling: https://ampl.com/mo-book/notebooks/03/shift-scheduling.html
-Maintenance Planning: https://ampl.com/mo-book/notebooks/03/maintenance-planning.html
-Energy Disptach problem: https://ampl.com/mo-book/notebooks/04/power-network.html
-Farmer's Problem: https://ampl.com/mo-book/notebooks/10/farmer.html
-Real World Shortest path: https://mobook.github.io/MO-book/notebooks/04/09-shortest-path-road-networks.html
-https://github.com/Pyomo/pyomo-gallery/wiki
-
-
-
-
-
-
+** Building Insulation: https://ampl.com/mo-book/notebooks/06/building-insulation.html
+* Energy Optimization: https://ampl.com/mo-book/notebooks/09/economicdispatch.html
+* Shift Scheduling: https://ampl.com/mo-book/notebooks/03/shift-scheduling.html
+* Maintenance Planning: https://ampl.com/mo-book/notebooks/03/maintenance-planning.html
+* Energy Disptach problem: https://ampl.com/mo-book/notebooks/04/power-network.html
+* Farmer's Problem: https://ampl.com/mo-book/notebooks/10/farmer.html
+* Real World Shortest path: https://mobook.github.io/MO-book/notebooks/04/09-shortest-path-road-networks.html
+* https://github.com/Pyomo/pyomo-gallery/wiki
 
 # Resources
 
