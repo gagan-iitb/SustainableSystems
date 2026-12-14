@@ -104,6 +104,15 @@ https://www.youtube.com/playlist?list=PLaoe2MTbJBvpFPyMMSOB-WrHofdHo3e74
 An analytical approach to optimizing sustainable farm operations through linear reformulation
 https://www.sciencedirect.com/science/article/pii/S2772662225000888
 
+# Similar courses
+1. Course from UIUC: https://courses.illinois.edu/schedule/2027/spring/ETMA/431
+2. Course from IIT KGP: https://erp.iitkgp.ac.in/ERPWebServices/curricula/commonFileDownloader.jsp?fileFullPath=/DATA/ARCHIVE/SUBJECT/SYLLABUS/2009/AG60064//AG60064_1.pdf
+3. Course 2 from IIT KGP: https://erp.iitkgp.ac.in/ERPWebServices/curricula/commonFileDownloader.jsp?fileFullPath=/DATA/ARCHIVE/SUBJECT/SYLLABUS/2009/AG69014//AG69014_1.pdf
+4. Course from IIT Delhi: CVL7805 – Optimization Techniques in Water Resources
+5. Book related to IIT Delhi's course: https://www.taylorfrancis.com/chapters/mono/10.1201/9781003478218-13/optimization-techniques-water-resources-raveendra-kumar-rai-chandra-ojha-vijay-singh
+
+
+
 
 
 
